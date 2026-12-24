@@ -28,7 +28,8 @@ A small, photo-book style placeholder for **girlonstarferry.com**. It is a Chris
 - **Type:** self-hosted Cormorant Garamond for display and captions; Helvetica Neue/system sans for metadata, buttons and controls; Songti SC / Noto Serif CJK for the vertical Chinese seals.
 - **Layout:** vertical scroll-snap photo book. Cover full-bleed; prologue typographic; archival pages as matted paper plates with slight rotation; later city pages full-bleed. 100svh sections, numbered folios `01`–`13`.
 - **Texture:** CSS grain overlay, inset vignette, warm sepia/contrast grading on photos to unify different eras.
-- **Signature details:** `board` ticket-style button, tiny ferry moving along the bottom progress line, vertical seals `天星小輪上的女孩` on cover and `抱緊眼前人` on prologue, closing Star Ferry line drawing.
+- **Signature details:** `board` ticket-style button, tiny ferry moving along the bottom progress line, vertical seals `天星小輪上的女孩` on cover and `抱緊眼前人` on prologue, closing motion photo of the Central WinterFest Christmas tree.
+- **Closing motion:** full-bleed Central Christmas tree photo with slow Ken Burns drift (26s alternate) + subtle drifting/twinkling light sparks; reduced-motion keeps the photo static. Text sits in the darkened lower third above the footer print.
 
 ## Photo book sequence
 
@@ -46,7 +47,7 @@ A small, photo-book style placeholder for **girlonstarferry.com**. It is a Chris
 12. Hong Kong, 2000s — Central skyline with Two IFC, `The city reached higher.` — matted plate
 13. Hong Kong, 2010s — harbour and financial district at night, `The harbour grew taller.` — full-bleed
 14. Hong Kong, 2020s — Star Ferry crossing Victoria Harbour with modern Central skyline, `Still crossing.` — full-bleed
-15. Closing — `Merry Christmas` / `and Happy Holidays.`
+15. Closing — animated Central Christmas tree photo (WinterFest 2025), `Merry Christmas` / `and Happy Holidays.`, credits link, `girlonstarferry.com`, `built by ET Dao · www.et-dao.com`
 
 ## Key photo
 
@@ -73,7 +74,7 @@ Browsers block autoplay, so audio starts on the first gesture (tap, click, key, 
 - `index.html` — cover, prologue, thirteen numbered photo pages, closing card, credits dialog, analytics snippet
 - `styles.css` — palette, paper photo mats, grain, layout, motion, responsive rules
 - `script.js` — board button, scroll progress ferry, credits dialog, generative score
-- `assets/images/` — graded photo assets and the key mother-daughter image
+- `assets/images/` — graded photo assets, closing Christmas tree photo, and key mother-daughter image
 - `assets/fonts/` — local Cormorant Garamond WOFF2 files
 - `assets/favicon.svg` — small ferry mark
 - `CNAME` — `girlonstarferry.com`
@@ -107,4 +108,4 @@ Static site, no build step. GitHub `main` → Vercel production.
 
 ## Credits
 
-All photo credits are in the in-site `credits` dialog. London is CC0; Hong Kong 2000s, Singapore 1987 and Shanghai 1992 are CC BY 2.0 and colour-graded; Hong Kong 2020s is CC BY 4.0 and colour-graded; cover and Hong Kong 2010s are CC BY-SA and colour-graded; the archive photos are public domain; the mother-daughter illustration is supplied artwork.
+All photo credits are in the in-site `credits` dialog. London is CC0; Hong Kong 2000s, Singapore 1987 and Shanghai 1992 are CC BY 2.0 and colour-graded; Hong Kong 2020s is CC BY 4.0 and colour-graded; cover, Hong Kong 2010s and the closing Central Christmas tree are CC BY-SA and colour-graded; the archive photos are public domain; the mother-daughter illustration is supplied artwork.
