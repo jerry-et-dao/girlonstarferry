@@ -4,7 +4,7 @@ A small, photo-book style placeholder for **girlonstarferry.com**. It is a Chris
 
 ## What is here
 
-- `index.html` — cover, prologue, eleven numbered photo pages, closing card, credits dialog
+- `index.html` — cover, prologue, thirteen numbered photo pages, closing card, credits dialog
 - `styles.css` — dark harbour palette, paper photo mats, grain, page transitions
 - `script.js` — board button, scroll progress ferry, credits dialog, original generative score
 - `assets/images/` — photos and the key mother-daughter image
@@ -26,8 +26,10 @@ A small, photo-book style placeholder for **girlonstarferry.com**. It is a Chris
 9. London — red double-decker bus crossing Tower Bridge, `The world widened.`
 10. Singapore, 1987 — Merlion at the Singapore River, `Another harbour.`
 11. Shanghai, 1992 — the Bund under construction, `Across the water.`
-12. Hong Kong today — vibrant harbour and financial district at night, `Still crossing.`
-13. Closing — `Merry Christmas` / `and Happy Holidays.`
+12. Hong Kong, 2000s — Central skyline with Two IFC, `The city reached higher.`
+13. Hong Kong, 2010s — harbour and financial district at night, `The harbour grew taller.`
+14. Hong Kong, 2020s — Palace Museum and ICC on the West Kowloon waterfront, `Still crossing.`
+15. Closing — `Merry Christmas` / `and Happy Holidays.`
 
 ## Key photo
 
@@ -62,4 +64,4 @@ For GitHub Pages, the included `CNAME` file handles the custom domain.
 
 ## Credits
 
-All photo credits are in the in-site `credits` dialog and in the vault project note. London is CC0; Singapore 1987 and Shanghai 1992 are CC BY 2.0 and colour-graded; cover and Hong Kong-today are CC BY-SA and colour-graded; the archive photos are public domain; the mother-daughter illustration is supplied artwork.
+All photo credits are in the in-site `credits` dialog and in the vault project note. London, Hong Kong 2020s are CC0; Hong Kong 2000s, Singapore 1987 and Shanghai 1992 are CC BY 2.0 and colour-graded; cover and Hong Kong 2010s are CC BY-SA and colour-graded; the archive photos are public domain; the mother-daughter illustration is supplied artwork.

@@ -552,6 +552,11 @@ a {
   --photo-h: clamp(330px, 60svh, 650px);
 }
 
+#hk-2000s {
+  --plate-w: 720px;
+  --photo-h: clamp(250px, 48svh, 540px);
+}
+
 .spread {
   grid-template-columns: minmax(0, 1.16fr) minmax(200px, 0.84fr);
   gap: clamp(32px, 6vw, 100px);
@@ -729,15 +734,26 @@ a {
   filter: sepia(0.16) saturate(0.86) contrast(1.04) brightness(0.9);
 }
 
-.hk-now-page .bleed-img {
+.hk-2010s-page .bleed-img {
   object-position: center 52%;
   filter: saturate(0.98) contrast(1.03) brightness(0.9);
 }
 
-.hk-now-page .bleed-shade {
+.hk-2010s-page .bleed-shade {
   background:
     linear-gradient(180deg, rgba(4, 15, 14, 0.12) 0%, rgba(4, 15, 14, 0.02) 38%, rgba(4, 15, 14, 0.78) 100%),
     linear-gradient(90deg, rgba(4, 15, 14, 0.46) 0%, rgba(4, 15, 14, 0.04) 56%, transparent 100%);
+}
+
+.hk-2020s-page .bleed-img {
+  object-position: center 52%;
+  filter: sepia(0.06) saturate(0.98) contrast(1.02) brightness(0.9);
+}
+
+.hk-2020s-page .bleed-shade {
+  background:
+    linear-gradient(180deg, rgba(4, 15, 14, 0.14) 0%, rgba(4, 15, 14, 0.02) 40%, rgba(4, 15, 14, 0.84) 100%),
+    linear-gradient(90deg, rgba(4, 15, 14, 0.52) 0%, rgba(4, 15, 14, 0.04) 60%, transparent 100%);
 }
 
 .bleed-copy {
@@ -1181,6 +1197,11 @@ a {
   #page-5 {
     --plate-w: min(100%, 350px);
     --photo-h: clamp(280px, 44svh, 470px);
+  }
+
+  #hk-2000s {
+    --plate-w: min(100%, 600px);
+    --photo-h: clamp(210px, 40svh, 440px);
   }
 
   .bleed-copy {
