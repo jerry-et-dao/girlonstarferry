@@ -28,7 +28,7 @@ A small, photo-book style placeholder for **girlonstarferry.com**. It is a Chris
 11. Shanghai, 1992 — the Bund under construction, `Across the water.`
 12. Hong Kong, 2000s — Central skyline with Two IFC, `The city reached higher.`
 13. Hong Kong, 2010s — harbour and financial district at night, `The harbour grew taller.`
-14. Hong Kong, 2020s — Palace Museum and ICC on the West Kowloon waterfront, `Still crossing.`
+14. Hong Kong, 2020s — Star Ferry crossing Victoria Harbour with the modern Central skyline behind, `Still crossing.`
 15. Closing — `Merry Christmas` / `and Happy Holidays.`
 
 ## Key photo
@@ -64,4 +64,4 @@ For GitHub Pages, the included `CNAME` file handles the custom domain.
 
 ## Credits
 
-All photo credits are in the in-site `credits` dialog and in the vault project note. London, Hong Kong 2020s are CC0; Hong Kong 2000s, Singapore 1987 and Shanghai 1992 are CC BY 2.0 and colour-graded; cover and Hong Kong 2010s are CC BY-SA and colour-graded; the archive photos are public domain; the mother-daughter illustration is supplied artwork.
+All photo credits are in the in-site `credits` dialog and in the vault project note. London is CC0; Hong Kong 2000s, Singapore 1987 and Shanghai 1992 are CC BY 2.0 and colour-graded; Hong Kong 2020s is CC BY 4.0 and colour-graded; cover and Hong Kong 2010s are CC BY-SA and colour-graded; the archive photos are public domain; the mother-daughter illustration is supplied artwork.
