@@ -52,6 +52,10 @@ python3 -m http.server 4173
 
 Open `http://localhost:4173`.
 
+## Analytics
+
+Vercel Web Analytics is enabled for the project. The plain-HTML snippet is at the bottom of `index.html`. Dashboard: Vercel → project `girlonstarferry` → Analytics.
+
 ## Deploy
 
 Any static host works. For Cloudflare Pages, Netlify, or Vercel:
